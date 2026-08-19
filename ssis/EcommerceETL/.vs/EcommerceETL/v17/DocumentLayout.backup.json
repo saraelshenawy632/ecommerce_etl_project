@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\Desktop\\ecommerce_etl_project\\ssis\\EcommerceETL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04A5B8-51F1-5F46-1D90-76EBF83E5037}|EcommerceETL\\EcommerceETL.dtproj|C:\\Users\\Hp\\Desktop\\ecommerce_etl_project\\ssis\\EcommerceETL\\EcommerceETL\\Load_Dimensions.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{5D04A5B8-51F1-5F46-1D90-76EBF83E5037}|EcommerceETL\\EcommerceETL.dtproj|solutionrelative:EcommerceETL\\Load_Dimensions.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Load_Dimensions.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\ecommerce_etl_project\\ssis\\EcommerceETL\\EcommerceETL\\Load_Dimensions.dtsx",
+              "RelativeDocumentMoniker": "EcommerceETL\\Load_Dimensions.dtsx",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\ecommerce_etl_project\\ssis\\EcommerceETL\\EcommerceETL\\Load_Dimensions.dtsx [Design]*",
+              "RelativeToolTip": "EcommerceETL\\Load_Dimensions.dtsx [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-18T19:35:07.389Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
